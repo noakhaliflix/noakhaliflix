@@ -1,0 +1,1053 @@
+<!DOCTYPE html>
+<html lang="bn" translate="no"><head><meta charset="UTF-8">
+<meta name="google-adsense-account" content="ca-pub-6844829191265517">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- NF_ANTI_HANG_V125 hang-governor: TV/lite default, throttle intervals/observers, pause AI/health while playing, DOM cap -->
+
+
+<!-- NF_MASTER_LITE_EARLY 1gb-ram-lite-guard -->
+
+<!-- /NF_MASTER_LITE_EARLY -->
+<script>/*NF239 early TV guard*/(function(){var tv=/TV|Android TV|SmartTV|Tizen|webOS|BRAVIA|AFT/i.test(navigator.userAgent)||(screen.width>=1280&&!('ontouchstart' in window));window.__NF_TV=tv;if(tv){document.documentElement.className+=' nf-tv-lite';var si=window.setInterval;window.setInterval=function(f,d){return si(f,Math.max(d||0,4000))};}})();</script><meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Noakhaliflix — ফ্রি লাইভ টিভি, সিনেমা আর খেলা</title>
+<meta name="description" content="Noakhaliflix: ফ্রি লাইভ টিভি, সিনেমা, খেলা, কিডস, গান আর প্রবাসী সেবা — সব এক জায়গায়। Developer: Nazrul Islam Shanto">
+<link rel="canonical" href="https://noakhaliflix.com/">
+<meta property="og:title" content="Noakhaliflix"><meta property="og:description" content="ফ্রি লাইভ টিভি, সিনেমা আর খেলা — সব এক জায়গায়"><meta property="og:url" content="https://noakhaliflix.com/">
+<link rel="icon" type="image/png" href="logo.png"><link rel="apple-touch-icon" href="logo.png"><meta property="og:image" content="https://noakhaliflix.com/logo.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Noakhaliflix"><meta property="og:locale" content="bn_BD"><meta name="robots" content="noindex,nofollow"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Noakhaliflix — ফ্রি লাইভ টিভি, সিনেমা আর খেলা"><meta name="twitter:description" content="বাংলাদেশি লাইভ টিভি, সিনেমা, খেলা, কিডস আর প্রবাসী সেবা — সব এক জায়গায়।"><meta name="twitter:image" content="https://noakhaliflix.com/logo.png"><meta name="google" content="notranslate"><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#003b8f"><link rel="apple-touch-icon" sizes="192x192" href="icon-192.png"><meta name="apple-mobile-web-app-title" content="Noakhaliflix"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin><link rel="preconnect" href="https://www.youtube-nocookie.com"><link rel="preconnect" href="https://www.youtube.com"><link rel="preconnect" href="https://i.ytimg.com"><link rel="preconnect" href="https://archive.org"><script defer src="https://cdn.jsdelivr.net/npm/hls.js@1.5.13/dist/hls.min.js"></script>
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Noakhaliflix", "url": "https://noakhaliflix.com/", "inLanguage": "bn", "publisher": {"@type": "Person", "name": "Nazrul Islam Shanto"}}</script>
+<!-- NF_V172 direct app download top, other download options removed -->
+
+<!-- /NF_V172CSS -->
+
+<!-- NF_V173 download section info + floating top banner -->
+
+<!-- /NF_V173CSS -->
+
+<!-- NF_V174 simple install + developer profile -->
+
+<!-- /NF_V174CSS -->
+
+
+<link rel="stylesheet" href="/app-v239.css"><link rel="preload" href="/app-v239.js" as="script"><link rel="preconnect" href="https://noakhaliflix-hourly.info-ni-shanto.workers.dev"><link rel="dns-prefetch" href="https://i.imgur.com"><link rel="dns-prefetch" href="https://www.youtube.com"><style>body{background:#000;color:#f5f1e6}#nfSplash{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:linear-gradient(180deg,#0077c8,#000);text-align:center}</style></head><body>
+<!-- NF_BOOT135 tv-boot-guard -->
+
+<!-- /NF_BOOT135 -->
+
+<div id="nfSplash" aria-hidden="true"><div class="nfWave"><img src="logo.png" alt="Nazrul Islam Shanto" loading="lazy" decoding="async"><div class="nfName">NOAKHALI<span>FLIX</span></div><div class="nfOpen"><i></i><i></i><i></i><i></i><span>পোর্টাল খুলছে…</span></div><div class="nfBar"><i></i></div></div></div>
+
+<header class="top" id="topbar">
+ <img class="headLogo" src="logo.png" alt="Nazrul Islam Shanto লোগো" loading="lazy" decoding="async"><div class="logo">NOAKHALI<span>FLIX</span><i>.</i></div>
+ <nav class="nav" id="topNav"></nav><div class="sp"></div>
+ <button class="iconbtn" onclick="go('live')" aria-label="Search">⌕</button>
+ <button class="iconbtn" id="langBtn" onclick="toggleLang()" style="width:auto;border-radius:20px;padding:0 14px;font-size:14px">EN</button>
+ <button id="authBtn" onclick="openAuth()">লগইন</button>
+ <button class="avatar" id="avatarBtn" onclick="go('profile')">😊</button>
+</header>
+<div id="playerWrap"><video id="v" controls playsinline></video><img class="nfWatermark" src="logo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+ <div class="pbar"><b id="nowPlaying"></b>
+  <button onclick="step(-1)">⏮</button><button onclick="step(1)">⏭</button>
+  <button id="favBtn" onclick="toggleFavCur()">♡</button>
+  <select id="sleepSel" onchange="setSleep(this.value)" title="Sleep Timer"><option value="0">😴 বন্ধ</option><option value="15">১৫ মিনিট</option><option value="30">৩০ মিনিট</option><option value="60">১ ঘণ্টা</option><option value="120">২ ঘণ্টা</option></select>
+  <button id="dataBtn" onclick="toggleData()">📉 Data</button>
+  <button onclick="full()">⛶</button><button onclick="closePlayer()">✕</button></div>
+</div>
+<main>
+<div id="nf173bar" role="region" aria-label="Noakhaliflix app download">
+<img src="/logo.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+<div class="tx"><b id="nf173barT">Noakhaliflix অ্যাপ</b><span id="nf173barS">ফ্রি · মাত্র ~২৪০KB · Android 6+</span></div>
+<a id="nf173dlBtn" href="/noakhaliflix-phone.apk" download>⬇ <span id="nf173dlT">ডাউনলোড</span></a>
+<button type="button" id="nf173close" aria-label="বন্ধ করুন">✕</button>
+</div>
+
+<section class="view on" id="view-home">
+<div class="spaceHead compactHead" id="spaceHead">
+<section id="nf172dl" aria-label="Noakhaliflix app download">
+<div class="nf173badge" id="nf173badge">🆓 ফ্রি · মাত্র ~২৪০KB</div>
+<h2 id="nf172title">⬇️ Noakhaliflix অ্যাপ ডাউনলোড করুন</h2>
+<p id="nf172sub">আমাদের নিজের অ্যাপ — শুধু দুটো অপশন: Android ফোনের অ্যাপ আর Android TV অ্যাপ। সব Android ফোন/ট্যাবলেট (Android 6+) ও সব Android TV / Google TV-তে চলবে।</p>
+<div class="nf172row">
+<a class="nf172btn" id="nf172phone" href="/noakhaliflix-phone.apk" download>📱 <span id="nf172phoneT">Android ফোনের অ্যাপ নামান</span><small id="nf172phoneS">সব ফোন ও ট্যাবলেট · Android 6+</small></a>
+<a class="nf172btn tv" id="nf172tv" href="/noakhaliflix-tv.apk" download>📺 <span id="nf172tvT">Android TV অ্যাপ নামান</span><small id="nf172tvS">সব Android TV · রিমোট তীর + OK + Back</small></a>
+</div>
+
+<div id="nf174alt"></div>
+<div class="nf173info" id="nf173info">
+<div><b id="nf173i1t">📱 সব Android ফোনে চলবে</b><span id="nf173i1">সব ব্র্যান্ডের ফোন ও ট্যাবলেট · Android 6 বা তার উপরে</span></div>
+<div><b id="nf173i2t">📺 সব Android TV-তে চলবে</b><span id="nf173i2">Android TV / Google TV · রিমোটের তীর + OK + Back</span></div>
+<div><b id="nf173i3t">⚡ মাত্র ~২৪০KB</b><span id="nf173i3">খুব হালকা, জায়গা প্রায় লাগেই না, দ্রুত খোলে</span></div>
+<div><b id="nf173i4t">🔒 নিরাপদ অনুমতি</b><span id="nf173i4">ক্যামেরা/মাইক অনুমতি নেই · শুধু ইন্টারনেট লাগে</span></div>
+<div><b id="nf173i5t">🔄 নিজে নিজে আপডেট</b><span id="nf173i5">সাইট আপডেট হলেই অ্যাপে নতুনটা আসবে, আবার নামাতে হবে না</span></div>
+<div><b id="nf173i6t">🆓 সম্পূর্ণ ফ্রি</b><span id="nf173i6">যে কেউ এখান থেকে সরাসরি ডাউনলোড করতে পারবে</span></div>
+</div>
+<div class="nf173steps" id="nf173steps">কীভাবে বসাবেন: ১) উপরের বাটনে চাপ দিয়ে অ্যাপ নামান → ২) নামানো ফাইলে টিপ দিন → ৩) “অজানা অ্যাপ” অনুমতি চাইলে Allow দিন → Install। TV-তে Downloader অ্যাপ বা USB দিয়ে <b>noakhaliflix.com/noakhaliflix-tv.apk</b> থেকে নামান। Facebook থেকে খুলে ডাউনলোড না হলে Chrome-এ সাইটটা খুলে নামান।</div>
+<div class="nf172note" id="nf172note">নামানোর পর ফাইলে টিপ দিন। ফোন “অজানা অ্যাপ” অনুমতি চাইলে Allow দিন — এটা আমাদের নিজের সাইটের অ্যাপ।</div>
+</section>
+
+
+<section id="nf174profile" aria-label="Developer profile">
+<img src="/developer.webp" alt="Nazrul Islam Shanto — Developer, Noakhaliflix" width="104" height="104" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='/developer.jpg'">
+<h2 id="nf174pname">👨‍💻 Developer — Nazrul Islam Shanto</h2>
+<p id="nf174psub">Noakhaliflix ভালোবাসা আর যত্নে তৈরি। আমাদের প্রোফাইল ও পেজগুলো এখানেই — যেকোনো দরকারে যোগাযোগ করুন।</p>
+<div class="nf174prow">
+<a id="nf174pfb" href="https://www.facebook.com/share/1A63YVDAC2/">📘 Facebook প্রোফাইল</a>
+<a id="nf174ptg" href="https://t.me/Noakhaliflix">✈️ Telegram</a>
+<a id="nf174pmail" href="mailto:info.ni.shanto@gmail.com">📧 ইমেইল করুন</a>
+</div>
+</section>
+<p class="compactTag">ফ্রি লাইভ টিভি, সিনেমা আর দরকারি সাইট — সব এক জায়গায়</p>
+<button class="pillbtn" onclick="document.getElementById('v5more').scrollIntoView({behavior:'smooth'})">⚙️ থিম · ভাষা ▾</button>
+<div class="langrow" id="langRow">
+<button class="on" data-lang="bn" onclick="setLangChoice(this,'bn')">বাংলা</button><button data-lang="en" onclick="setLangChoice(this,'en')">ইংরেজি</button></div>
+<div class="bigsearch">🔎<input id="bigQ" placeholder="সব জায়গায় খুঁজুন… গোপাল, কার্টুন, সিনেমা" onkeydown="if(event.key==='Enter')bigSearch()"><button class="pillbtn" onclick="bigSearch()">খুঁজুন</button></div>
+<div id="visitorLine" style="color:var(--gold);font-weight:700"></div></div>
+
+ <h1 id="nf208H1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">Noakhaliflix — ফ্রি লাইভ টিভি, সিনেমা আর খেলা · Developer Nazrul Islam Shanto (নাজরুল ইসলাম শান্ত)</h1><div class="hero" id="hero"><div class="heroIn">
+  <div class="kicker" data-i="kicker">NOAKHALIFLIX অরিজিনাল · লাইভ</div>
+  <h1 id="heroTitle">T Sports Live</h1><p id="heroDesc"></p>
+  <div class="btnrow"><button class="play" onclick="heroPlay()">▶ <span data-i="play">চালান</span></button>
+  <button class="ghost" onclick="heroInfo()">ⓘ <span data-i="info">আরো তথ্য</span></button>
+  <button class="ghost" onclick="heroList()">＋ <span data-i="mylist">আমার লিস্ট</span></button></div>
+ </div><div class="dots" id="heroDots"></div></div>
+ <div class="ticker"><b data-i="tickerB">প্রবাসী নিউজ</b><div class="track" id="tickerTrack"></div></div>
+ 
+<div id="v5home"></div>
+<div class="widgetgrid">
+ <div class="widget"><h3>🕌 নামাজের সময় (ঢাকা)</h3><div id="prayerBox">লোড হচ্ছে…</div></div>
+ <div class="widget"><h3>🌤️ আবহাওয়া (ঢাকা)</h3><div id="weatherBox">লোড হচ্ছে…</div></div>
+ <div class="widget"><h3>💱 কারেন্সি</h3><div id="currBox">লোড হচ্ছে…</div>
+ <input id="currAmt" type="number" value="100"><select id="currSel"><option>EUR</option><option>USD</option><option>GBP</option><option>SAR</option><option>AED</option></select><button class="act gold" onclick="calcCurr()">হিসাব করুন</button><div id="currOut"></div></div>
+ <div class="widget"><h3>📻 রেডিও</h3><div id="radioBox"></div><audio id="radioAudio" controls style="width:100%"></audio></div>
+</div>
+<div class="panel"><h2>🔍 Noakhaliflix Search — অ্যাপের ভেতরে খুঁজুন</h2>
+<p class="nfcredit" style="opacity:.85;font-size:13px;margin:4px 2px 8px">✨ Noakhaliflix দ্বারা সাজানো · ভিডিও প্লেয়ারে মূল প্রকাশকের ব্র্যান্ডিং থাকবে।</p><div class="bigsearch"><input id="ytQ" placeholder="বাংলা নাটক, গোপাল ভাঁড়, খেলা…"><button class="pillbtn" onclick="ytSearch()">খুঁজুন</button></div>
+<iframe class="yt" id="ytFrame" title="Noakhaliflix Player" allowfullscreen loading="lazy"></iframe></div>
+<div class="rowwrap" id="homeRows"></div>
+</section>
+<section class="view" id="view-live"><div class="toolbar">
+  <div class="search">⌕<input id="q" data-ph="searchPh" placeholder="সব জায়গায় খুঁজুন…"><button class="iconbtn" id="mic">🎙</button></div>
+  <div class="chips" id="chips"></div>
+  <div class="jump"><input id="jumpNo" type="number" min="1" data-ph="jumpPh" placeholder="চ্যানেল নং"><button onclick="jump()">▶ <span data-i="go">যান</span></button>
+  <span id="count" style="color:#b3b3b3"></span></div></div>
+ <div id="liveCinemaRows"></div><div class="grid" id="grid"></div></section>
+<section class="view" id="view-cinema"><div class="toolbar"><h1 data-i="cinema">সিনেমা হাউজ</h1></div><div id="cinemaRows"></div><div id="v5cinema"></div></section>
+<section class="view" id="view-kids">
+ <div class="kidsHero"><h1>🧒 <span data-i="kids">কিডস</span></h1><p data-i="kidsDesc">বাংলা কার্টুন সবার আগে — ছবি দেখে ট্যাপ করলেই চলবে।</p>
+ <button class="play" onclick="exitKids()">🔒 <span data-i="exitKids">কিডস থেকে বের হন (PIN)</span></button></div>
+ <div id="kidsRows"></div><div id="v5kids"></div></section>
+<section class="view" id="view-music"><div class="toolbar"><h1 data-i="music">গান</h1></div><div id="musicRows"></div><div id="v5music"></div></section>
+<section class="view" id="view-games"><div class="toolbar"><h1 data-i="games">গেমস</h1></div>
+ <div class="panel"><h2>🎯 ট্যাপ টার্গেট</h2><p><span data-i="score">স্কোর</span>: <b id="tapScore">0</b> · <span data-i="time">সময়</span>: <b id="tapTime">30</b> <span>সেকেন্ড</span></p>
+ <div id="tapArea"><button id="tapDot" style="display:none">🎯</button></div><br><button class="act" onclick="startTap()" data-i="start">শুরু করুন</button></div>
+ <div class="panel"><h2>🃏 মেমোরি কার্ড</h2><p><span data-i="moves">চাল</span>: <b id="memMoves">0</b></p><div class="gamegrid" id="memGrid"></div><br><button class="act alt" onclick="startMem()" data-i="again">আবার খেলুন</button></div>
+ <div class="panel"><h2>🧠 বাংলাদেশ কুইজ</h2><p id="quizQ"></p><div id="quizOpts" style="display:grid;gap:9px"></div><p id="quizMsg"></p></div></section>
+<section class="view" id="view-probashi"><div class="toolbar"><h1 data-i="probashi">প্রবাসী ও জরুরি সেবা</h1></div>
+ <div class="panel"><h2>🇧🇩 BMET</h2><div class="kv">
+  <div class="stat"><b>BMET</b><span data-i="bmet1">বহির্গমন ছাড়পত্র ও কর্মসংস্থান তথ্য</span></div>
+  <div class="stat"><b>OEP</b><span data-i="bmet2">অনলাইন রেজিস্ট্রেশন ও যাচাই</span></div></div>
+  <p><button class="act" onclick="openSite('https://www.bmet.gov.bd/','BMET')">bmet.gov.bd</button> <button class="act" onclick="openSite('https://oep.gov.bd/','BMET OEP')">oep.gov.bd</button> <button class="act" onclick="openSite('https://raims.oep.gov.bd/agencies','এজেন্সি লাইসেন্স যাচাই')" data-i="agency">এজেন্সি লাইসেন্স যাচাই</button></p>
+  <p style="color:#f2b705" data-i="fraud">⚠️ দালালকে টাকা দেওয়ার আগে লাইসেন্স যাচাই করুন।</p></div>
+ <div class="panel"><h2>💱 <span data-i="remit">রেমিট্যান্স হিসাব</span></h2>
+  <label data-i="amount">পরিমাণ</label><input id="remAmt" type="number" value="100">
+  <label data-i="currency">মুদ্রা</label><select id="remCur"><option value="130">EUR (€)</option><option value="122">USD ($)</option><option value="155">GBP (£)</option><option value="33">AED</option><option value="32.5">SAR</option><option value="2.7">PLN (zł)</option></select>
+  <button class="act" onclick="calcRemit()" data-i="calc">হিসাব করুন</button><p id="remOut" style="font-size:20px"></p>
+  <small style="color:#b3b3b3" data-i="remitNote">আনুমানিক হার (হারের তারিখ দেওয়া নেই) — পাঠানোর আগে আসল হার যাচাই করুন।</small><!-- NF_V193 --></div>
+ <div class="panel"><h2>🚨 <span data-i="emergency">জরুরি নম্বর (বাংলাদেশ)</span></h2><div class="kv">
+  <div class="stat"><b>999</b>জরুরি</div><div class="stat"><b>102</b>ফায়ার</div><div class="stat"><b>333</b>সরকারি তথ্য</div>
+  <div class="stat"><b>16263</b>স্বাস্থ্য</div><div class="stat"><b>109</b>নারী/শিশু</div><div class="stat"><b>1098</b>শিশু</div></div></div>
+ <div class="panel"><h2>📊 Noakhaliflix BMET AI — দৈনিক কর্মসংস্থান</h2>
+<div class="kv"><div class="stat"><b>3,791 জন</b>একদিনে · 40 দেশ</div><div class="stat"><b>725,367 জন</b>বছরে · 120 দেশ</div>
+<div class="stat"><b>382</b>সাসপেন্ড/বাতিল এজেন্সি লাইসেন্স (147+235)</div><div class="stat"><b>সূত্র</b>BMET/OEP অফিসিয়াল · শেষ পাওয়া তথ্য ২৪ ডিসেম্বর ২০২৬ যাচাই — আজকের সংখ্যা অফিসিয়াল তালিকায় দেখুন</div> <!-- NF_V193 --></div>
+<p><button class="act gold" onclick="openSite('https://oep.gov.bd/','BMET OEP')">BMET দৈনিক তালিকা</button>
+<button class="act" onclick="openSite('https://raims.oep.gov.bd/agencies','এজেন্সি লাইসেন্স যাচাই')">🚫 দালাল/এজেন্সি যাচাই</button>
+<button class="act alt" onclick="openSite('https://www.bmet.gov.bd/','BMET')">BMET অফিসিয়াল</button></p>
+<p style="color:#f2b705">⚠️ টাকা দেওয়ার আগে এজেন্সির লাইসেন্স যাচাই করুন। ভুয়া ভিসা/কাগজে টাকা দেবেন না।</p></div>
+<div class="panel"><h2>🛂 ভিসা ও ওয়ার্ক পারমিট যাচাই</h2>
+<p><button class="act" onclick="openSite('https://oep.gov.bd/','BMET OEP যাচাই')">BMET ছাড়পত্র যাচাই</button>
+<button class="act alt" onclick="openSite('https://www.absher.sa/','Saudi Absher')">সৌদি Absher</button>
+<button class="act alt" onclick="openSite('https://malaysiavisa.imi.gov.my/','Malaysia eVISA')">মালয়েশিয়া eVISA</button></p></div>
+<div class="panel"><h2>💚 প্রবাসী কল্যাণ সুবিধা</h2><div class="kv">
+<div class="stat"><b>৳3 লাখ</b>মৃত্যু অনুদান*</div><div class="stat"><b>৳35 হাজার</b>লাশ পরিবহন*</div>
+<div class="stat"><b>বিমা</b>প্রবাসী বিমা সুবিধা*</div><div class="stat"><b>চিকিৎসা</b>সহায়তা*</div></div>
+<small>*সর্বশেষ যাচাই অনুযায়ী; আবেদনের আগে অফিসিয়াল নিয়ম দেখুন।</small>
+<p><button class="act" onclick="openSite('https://www.wewb.gov.bd/','প্রবাসী কল্যাণ বোর্ড')">কল্যাণ বোর্ড</button>
+<button class="act alt" onclick="openSite('https://www.boesl.gov.bd/','BOESL')">BOESL সরকারি চাকরি</button>
+<button class="act alt" onclick="openSite('https://www.pkbl.gov.bd/','প্রবাসী কল্যাণ ব্যাংক')">প্রবাসী কল্যাণ ব্যাংক</button></p></div>
+<div class="panel"><h2>💼 দেশভিত্তিক চাকরি ও ইমিগ্রেশন নিউজ</h2>
+<p>সৌদি, মালয়েশিয়া, কাতার, ওমান, ইতালি, পোল্যান্ডসহ ইউরোপ — BMET দৈনিক সংখ্যা দেখলেই বোঝা যাবে কোন দেশে এখন লোক যাচ্ছে।</p>
+<p><button class="act gold" onclick="openSite('https://www.bmet.gov.bd/','BMET চাকরির খবর')">সরকারি চাকরির খবর</button>
+<button class="act alt" onclick="openSite('https://www.probashi.gov.bd/','প্রবাসী কল্যাণ মন্ত্রণালয়')">মন্ত্রণালয়</button></p>
+<div class="kv"><div class="stat"><b>999</b>জরুরি</div><div class="stat"><b>333</b>সরকারি তথ্য</div><div class="stat"><b>16263</b>স্বাস্থ্য</div><div class="stat"><b>109</b>নারী/শিশু</div></div></div>
+<div id="probashiRows"></div></section>
+<section class="view" id="view-more"><div class="toolbar"><h1 data-i="more">আরো সেবা</h1></div><div id="moreRows"></div>
+<div id="v5more">
+<div class="panel" data-admin-only="1"><h2>🤖 Noakhaliflix AI পরিচালক</h2><div class="chatbox" id="aiChat"><div>আসসালামু আলাইকুম বন্ধু! আমি Noakhaliflix AI পরিচালক। চ্যানেল, সিনেমা, খেলা বা প্রবাসী সেবা নিয়ে জিজ্ঞেস করুন।</div></div>
+<div class="bigsearch"><input id="aiQ" placeholder="AI-কে জিজ্ঞেস করুন…" onkeydown="if(event.key==='Enter')aiAsk()"><button class="pillbtn" onclick="aiAsk()">পাঠান</button></div></div>
+<div class="panel"><h2>📌 নোটিশ বোর্ড</h2><div id="noticeList"></div><input id="noticeIn" class="nf206admin" placeholder="নতুন নোটিশ লিখুন" style="width:100%;background:#0008;color:#fff;border:1px solid #ffffff2a;border-radius:9px;padding:11px"><br><br><button class="act gold nf206admin" onclick="addNotice()">নোটিশ যোগ করুন</button></div>
+<div class="panel"><h2>⬇️ অ্যাপ ডাউনলোড</h2><p>📱 Android / Android TV · 🍎 iPhone · 💻 ল্যাপটপ · 📺 স্মার্ট টিভি</p><p>Android ফোন ও Android TV-র জন্য সরাসরি অ্যাপ ডাউনলোড করুন।</p><!-- NF_V202 more direct APK --><button class="act gold" onclick="installApp()">অ্যাপ ইনস্টল করুন</button> <button class="act alt" onclick="shareApp()">শেয়ার করুন</button></div>
+<div class="panel"><h2>🚀 ভবিষ্যৎ ফিচার — আগামী ৫/১০ বছরের সুইচ</h2><div id="futureBox"></div><p style="color:var(--mut)">সুইচ বন্ধ থাকলে ব্যবহারকারী কিছু দেখবে না।</p></div>
+</div>
+
+ <div class="panel"><h2>⚙️ <span data-i="settings">সেটিংস</span></h2>
+  <p><button class="act alt" onclick="toggleTheme()" data-i="theme">থিম বদলান</button>
+  
+  <button class="act alt" onclick="shareApp()" data-i="share">শেয়ার করুন</button>
+  <button class="act gold" onclick="installApp()" data-i="install">অ্যাপ ইনস্টল করুন</button></p>
+  <p><button class="act alt" onclick="showDoc('privacy')" data-i="privacy">প্রাইভেসি</button>
+  <button class="act alt" onclick="showDoc('terms')" data-i="terms">শর্তাবলি</button>
+  <button class="act alt" onclick="go('admin')" data-i="admin">অ্যাডমিন প্যানেল</button></p></div></section>
+<section class="view" id="view-profile"><div class="toolbar"><h1 data-i="profile">আমার প্রোফাইল</h1></div>
+ <div class="panel"><div class="dev"><button class="avatar" id="profAvatar" onclick="cycleAvatar()">😊</button>
+  <div><b id="profNameView">বন্ধু</b><br><span style="color:#b3b3b3" data-i="profSub">ফেভারিট, লিস্ট আর দেখা চ্যানেল এখানে থাকে</span></div></div>
+  <label data-i="yourName">আপনার নাম</label><input id="profName" placeholder="নাম">
+  <button class="act" onclick="saveProfile()" data-i="save">সেভ করুন</button>
+  <div class="kv" style="margin-top:16px"><div class="stat"><b id="stFav">0</b><span data-i="favs">ফেভারিট</span></div>
+  <div class="stat"><b id="stList">0</b><span data-i="mylist">আমার লিস্ট</span></div>
+  <div class="stat"><b id="stCont">0</b><span data-i="cont">দেখা চালিয়ে যান</span></div></div></div>
+ <div id="profileRows"></div></section>
+
+<section class="view" id="view-auth"><div class="authwrap"><div class="authcard">
+<h1>NOAKHALI<span style="color:var(--red)">FLIX</span></h1>
+<p style="color:var(--mut)">লগইন করুন — ফেভারিট, লিস্ট আর প্রোফাইল আপনার থাকবে।</p>
+<div class="authtabs">
+<button id="tabLogin" class="on" onclick="authTab('login')">লগইন</button>
+<button id="tabSignup" onclick="authTab('signup')">নতুন অ্যাকাউন্ট</button>
+<button id="tabForgot" onclick="authTab('forgot')">পাসওয়ার্ড ভুলে গেছেন?</button></div>
+<div id="authLogin">
+<input id="liEmail" type="email" placeholder="ইমেইল" autocomplete="email">
+<input id="liPass" type="password" placeholder="পাসওয়ার্ড" autocomplete="current-password">
+<button class="authbig" onclick="doLogin()">লগইন করুন</button>
+<button class="authlink" onclick="authTab('forgot')">পাসওয়ার্ড ভুলে গেছেন?</button>
+<button class="authlink" onclick="authTab('signup')">নতুন অ্যাকাউন্ট খুলুন</button></div>
+<div id="authSignup" style="display:none">
+<input id="suName" placeholder="আপনার নাম" autocomplete="name">
+<input id="suEmail" type="email" placeholder="ইমেইল" autocomplete="email">
+<input id="suPass" type="password" placeholder="নতুন পাসওয়ার্ড (কমপক্ষে ৬ অক্ষর)" autocomplete="new-password">
+<button class="authbig authgreen" onclick="doSignup()">অ্যাকাউন্ট খুলুন</button></div>
+<div id="authForgot" style="display:none">
+<input id="fpEmail" type="email" placeholder="আপনার ইমেইল">
+<button class="authbig" onclick="doForgot()">রিসেট কোড পাঠান</button>
+<p id="fpMsg" style="color:var(--gold)"></p>
+<input id="fpCode" inputmode="numeric" placeholder="৬ সংখ্যার কোড">
+<input id="fpPass" type="password" placeholder="নতুন পাসওয়ার্ড">
+<button class="authbig authgreen" onclick="doReset()">পাসওয়ার্ড বদলান</button>
+<small style="color:var(--mut)">সৎ কথা: এখনো ইমেইল সার্ভার যুক্ত হয়নি, তাই কোড এই ডিভাইসেই দেখানো হয়। ডোমেইনে সার্ভার চালু হলে কোড ইমেইলে যাবে।</small></div>
+<div id="authUser" style="display:none">
+<p>✅ লগইন আছেন: <b id="authWho"></b></p>
+<button class="authbig" onclick="go('profile')">আমার প্রোফাইল</button>
+<button class="authbig" style="background:#333" onclick="doLogout()">লগআউট</button></div>
+<p id="authMsg" style="color:var(--gold)"></p>
+</div></div></section>
+<section class="view" id="view-admin"><div class="toolbar"><h1>🛡 <span data-i="admin">অ্যাডমিন প্যানেল</span></h1></div>
+ <div class="panel" id="adminLock"><h2>🔐 PIN</h2><p data-i="adminPinNote">প্রথমবার নিজের PIN বসান।</p>
+  <input id="adminPin" type="password" inputmode="numeric" placeholder="PIN"><button class="act" onclick="adminEnter()" data-i="enter">ঢুকুন</button></div>
+ <div id="adminBody" style="display:none">
+  <div class="panel"><h2>➕ <span data-i="addSite">সাইট যোগ করুন (নাম + লিংক)</span></h2>
+   <input id="siteName" data-ph="siteNamePh" placeholder="সাইটের নাম"><input id="siteUrl" placeholder="https://...">
+   <button class="act" onclick="addSite()" data-i="add">যোগ করুন</button><div id="siteList"></div></div>
+  <div class="panel"><h2>📺 <span data-i="addChannel">চ্যানেল যোগ করুন</span></h2>
+   <input id="chName" data-ph="chNamePh" placeholder="চ্যানেলের নাম"><input id="chUrl" placeholder="https://.../stream.m3u8">
+   <button class="act" onclick="addChannel()" data-i="add">যোগ করুন</button></div>
+  <div class="panel"><h2>📋 M3U</h2><input id="m3uUrl" placeholder="M3U URL">
+   <textarea id="m3uText" rows="5" data-ph="m3uPh" placeholder="M3U পেস্ট করুন"></textarea>
+   <button class="act" onclick="addM3U()" data-i="import">ইমপোর্ট করুন</button><p id="m3uMsg"></p>
+   <small style="color:#b3b3b3" data-i="m3uNote">শুধু নিজের/অনুমতিপ্রাপ্ত/ফ্রি-টু-এয়ার প্লেলিস্ট।</small></div>
+  <div class="panel"><h2>🧒 কিডস PIN</h2><input id="kidsPinNew" type="password" inputmode="numeric" placeholder="নতুন কিডস PIN">
+   <button class="act alt" onclick="setKidsPin()" data-i="save">সেভ করুন</button></div>
+  <div class="adminGrid">
+  <div class="panel"><h2>🎨 সাইট সেটিংস</h2>
+   <label>সাইটের নাম</label><input id="setName" placeholder="Noakhaliflix">
+   <label>লোগো (ইমোজি/অক্ষর)</label><input id="setLogo" placeholder="🔥">
+   <label>মূল রং</label><input id="setAccent" type="color" value="#e50914">
+   <label>সবুজ রং</label><input id="setGreen" type="color" value="#0e9f6e">
+   <label>টিকার লেখা</label><textarea id="setTicker" rows="3"></textarea>
+   <button class="act" onclick="saveSettings()">সেটিংস সেভ করুন</button></div>
+  <div class="panel"><h2>📋 M3U — ফাইল / ক্যাটাগরি</h2>
+   <input id="m3uFile" type="file" accept=".m3u,.m3u8,text/plain">
+   <select id="m3uCat"><option value="সাধারণ">সাধারণ</option><option value="বাংলা চ্যানেল">বাংলা চ্যানেল</option><option value="খেলা">খেলা</option><option value="সংবাদ">সংবাদ</option><option value="কিডস">কিডস</option><option value="গান">গান</option><option value="হিন্দি">হিন্দি</option><option value="পাকিস্তানি">পাকিস্তানি</option><option value="নেপালি">নেপালি</option><option value="এশিয়ান">এশিয়ান</option><option value="সিনেমা">সিনেমা</option></select>
+   <p><small style="color:var(--mut)">উপরের M3U ঘরে লিংক/পেস্ট বা এখানে ফাইল — সব চ্যানেল গ্রিডে যোগ হবে, ডুপ্লিকেট বাদ।</small></p>
+   <button class="act" onclick="addM3U()">M3U ইমপোর্ট করুন</button><p id="m3uMsg2"></p></div>
+  <div class="panel"><h2>🔌 Xtream কোড</h2>
+   <input id="xtHost" placeholder="সার্ভার: http://example.com:8080">
+   <input id="xtUser" placeholder="ব্যবহারকারীর নাম">
+   <input id="xtPass" type="password" placeholder="পাসওয়ার্ড (সেভ হয় না)">
+   <button class="act" onclick="addXtream()">Xtream থেকে চ্যানেল আনুন</button><p id="xtMsg"></p>
+   <small style="color:var(--mut)">শুধু নিজের/অনুমতিপ্রাপ্ত অ্যাকাউন্ট। পাসওয়ার্ড এই ডিভাইসে সেভ করা হয় না।</small></div>
+  <div class="panel"><h2>📺 চ্যানেল ম্যানেজ</h2>
+   <input id="manageQ" placeholder="চ্যানেল খুঁজুন…" oninput="clearTimeout(window._nf193mq);window._nf193mq=setTimeout(renderManage,180)"><!-- NF_V193 -->
+   <div id="manageList" style="max-height:420px;overflow:auto"></div>
+   <button class="act alt" onclick="restoreHidden()">লুকানো সব ফিরিয়ে আনুন</button></div>
+  <div class="panel"><h2>👥 ব্যবহারকারী (এই ডিভাইস)</h2><div id="userList"></div></div>
+  <div class="panel"><h2>💾 ব্যাকআপ</h2>
+   <button class="act" onclick="exportBackup()">ব্যাকআপ ডাউনলোড (JSON)</button>
+   <input id="backupFile" type="file" accept=".json,application/json">
+   <button class="act alt" onclick="importBackup()">ব্যাকআপ ফিরিয়ে আনুন</button><p id="backupMsg"></p></div>
+  <div class="panel"><h2>🚀 ভবিষ্যৎ ফিচার সুইচ</h2><div id="adminFutureBox"></div></div>
+  <div class="panel"><h2>🔐 অ্যাডমিন PIN</h2>
+   <input id="adminPinNew" type="password" placeholder="নতুন অ্যাডমিন PIN">
+   <button class="act alt" onclick="changeAdminPin()">PIN বদলান</button>
+   <button class="act" onclick="adminLogout()">অ্যাডমিন লগআউট</button></div>
+  </div>
+
+ </div></section>
+</main>
+<footer><div class="dev"><img class="devPhoto" src="developer.jpg" alt="Nazrul Islam Shanto — Developer, Noakhaliflix" width="600" height="600" loading="lazy" onerror="this.onerror=null;this.src='logo.png'"><div><b>✨ Developer — Nazrul Islam Shanto (নাজরুল ইসলাম শান্ত)</b> · <a href="/developer">ডেভেলপার প্রোফাইল / Developer profile</a><br>
+ <span data-i="devSub">ভালোবাসা আর যত্নে তৈরি</span><br>
+ 📧 info.ni.shanto@gmail.com · ni.shanto.info@gmail.com · shanto2021.org@gmail.com<br>
+ <a href="https://www.facebook.com/share/1A63YVDAC2/">Facebook</a> ·
+ <a href="https://t.me/Noakhaliflix">Telegram — টেলিগ্রামেও মাঝে মাঝে সিনেমা আসবে</a></div></div>
+ <p>Noakhaliflix © 2026 · <span data-i="footNote">শুধু বৈধ ফ্রি-টু-এয়ার ও অফিসিয়াল উৎস।</span></p></footer>
+<nav class="bottom" id="bottomNav"></nav>
+<div class="modal" id="modal"><div class="sheet"><button class="x" onclick="closeModal()">✕</button><div id="modalBody"></div></div></div>
+
+<div id="embedModal"><div class="embedbar"><b id="embedTitle">Noakhaliflix</b>
+<button class="iconbtn" onclick="closeEmbed()">✕</button></div>
+<img class="nfWatermark" src="logo.png" alt="" aria-hidden="true" loading="lazy" decoding="async"><iframe id="embedFrame" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<div class="embednote" id="embedNote" style="display:none">এই সাইট ভেতরে খুলতে বাধা দিলে অন্য চ্যানেল/সাইট চেষ্টা করুন — আপনাকে সাইটের বাইরে নেওয়া হবে না।</div></div>
+<div class="toast" id="toast"></div>
+
+<div id="siteModal"><div class="bar"><b id="siteTitle">Noakhaliflix</b><button class="act gold" onclick="closeSite()">✕ বন্ধ করুন</button></div><iframe id="siteFrame" title="Noakhaliflix in-app" allowfullscreen allow="autoplay; encrypted-media; picture-in-picture; fullscreen"></iframe><div class="note">সবকিছু Noakhaliflix-এর ভেতরেই চলছে। কোনো সাইট ভেতরে চলতে না দিলে সেটা ওই সাইটের নিয়ম — অন্য চ্যানেল/সাইট বেছে নিন।</div></div>
+
+
+
+
+<!-- NF_V13_MODERN -->
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@500;700;800;900&display=swap" rel="stylesheet">
+
+
+
+<div id="v15drawer" role="dialog" aria-label="More menu"><div class="box"><div style="display:flex;justify-content:space-between;align-items:center"><h2 id="v15title">সব একসাথে</h2><button onclick="document.getElementById('v15drawer').classList.remove('on')" style="background:#ef4444;color:#fff;border:0;border-radius:12px;padding:10px 14px">✕</button></div><div id="v15grid"></div></div></div>
+
+<!-- NF_V20_SECURE -->
+
+
+<!-- /NF_V20_SECURE -->
+
+
+
+
+
+<!-- NF_V21_TV_HOME -->
+
+
+<!-- /NF_V21_TV_HOME -->
+
+
+
+
+<!-- NF_V22_CINEMA_SITES -->
+
+
+<!-- /NF_V22_CINEMA_SITES -->
+
+<!-- NF_V25_RADIO -->
+
+
+<!-- /NF_V25_RADIO -->
+
+
+<!-- NF_V26 -->
+
+
+<!-- /NF_V26 -->
+
+
+
+<!-- NF_V27 -->
+
+
+<!-- /NF_V27 -->
+
+
+<!-- NF_V28 -->
+
+
+<!-- /NF_V28 -->
+
+<!-- NF_V30 -->
+
+
+<!-- /NF_V30 -->
+
+<!-- NF_V31 -->
+
+
+<!-- /NF_V31 -->
+
+<!-- NF_V32 -->
+
+
+<!-- /NF_V32 -->
+
+
+<!-- NF_V33 -->
+
+<!-- /NF_V33 -->
+
+<!-- NF_V34 probashi-immigration-ai -->
+
+
+<!-- /NF_V34 -->
+
+<!-- NF_V35 -->
+
+
+<!-- /NF_V35 -->
+
+<!-- NF_V37 player-small-top-expand -->
+
+
+<!-- /NF_V37 -->
+
+
+<!-- NF_V38 free-cinema-taps -->
+
+
+<!-- /NF_V38 -->
+
+<!-- NF_V40 -->
+
+
+<!-- /NF_V40 -->
+
+<!-- NF_V41 -->
+
+
+<!-- /NF_V41 -->
+
+<!-- NF_V42 -->
+
+
+<!-- /NF_V42 -->
+
+<!-- NF_V43 -->
+
+
+<!-- /NF_V43 -->
+
+<!-- NF_V44 -->
+
+<!-- /NF_V44 -->
+
+<!-- NF_V45 -->
+
+
+<!-- /NF_V45 -->
+
+<!-- NF_V46 play-fix -->
+
+
+<!-- /NF_V46 -->
+
+<!-- NF_V47 -->
+
+<!-- /NF_V47 -->
+
+<!-- NF_V48 PWA install + background audio -->
+
+<div id="nf48Install" role="dialog" aria-label="Install Noakhaliflix">
+ <img src="icon-192.png" alt="Noakhaliflix" loading="lazy" decoding="async">
+ <div class="tx"><b id="nf48Title"></b><small id="nf48Sub"></small></div>
+ <button id="nf48Go" type="button"></button>
+ <button id="nf48X" type="button" aria-label="Close">✕</button>
+</div>
+
+<!-- /NF_V48 -->
+
+<!-- NF_V49 -->
+
+<!-- /NF_V49 -->
+
+<!-- NF_V50 serial user ID -->
+
+<!-- /NF_V50 -->
+
+<!-- NF_V51 silent auto-update -->
+
+<!-- /NF_V51 -->
+
+<!-- NF_V53 buffering-logo + corner watermark -->
+
+
+<!-- /NF_V53 -->
+
+<!-- NF_V54 playback stuck-loading fix -->
+
+
+<!-- /NF_V54 -->
+
+<!-- NF_V55_START -->
+
+
+<!-- NF_V55_END -->
+
+
+<!-- NF_V56 deep buffering fix -->
+
+
+<!-- /NF_V56 -->
+
+
+<!-- NF_V57 clean player: observer self-kill fix + simple reliable HLS -->
+
+<!-- /NF_V57 -->
+
+
+
+
+<!-- NF_V58 sound-stays-on + kids categories + typo search -->
+
+
+<!-- /NF_V58 -->
+
+
+
+<!-- NF_V70 archive-cinema-direct-play -->
+
+
+<!-- /NF_V70 -->
+
+<!-- NF_V71 logo-click-home -->
+
+
+<!-- /NF_V71 -->
+
+<!-- NF_V72 -->
+
+<!-- /NF_V72 -->
+
+<!-- NF_V73 BTV family official -->
+
+<!-- /NF_V73 -->
+
+<!-- NF_V74 buffering-logo + request-form + dubbing + public-counter -->
+
+
+<!-- /NF_V74 -->
+
+<!-- NF_V75 youtube-playback + admin-ai-activate -->
+
+
+<!-- /NF_V75 -->
+
+<!-- NF_V76 bmet-top-serial -->
+
+
+<!-- /NF_V76 -->
+
+<!-- NF_V78 master-ai-bubble -->
+
+
+<!-- /NF_V78 -->
+
+
+<!-- NF_V79 header-overlap-fix -->
+
+
+<!-- /NF_V79 -->
+
+
+<!-- NF_V80 hero-play-fix -->
+
+
+<!-- /NF_V80 -->
+
+<!-- NF_V81 noakhaliflix-credit-labels -->
+
+<!-- NF_V82 games-expansion -->
+
+
+<!-- /NF_V82 -->
+
+
+
+
+<!-- NF_V83 ludo-carrom -->
+
+
+<!-- /NF_V83 -->
+
+
+<!-- NF_V84 deep-playback-fix -->
+
+
+<!-- /NF_V84 -->
+
+
+<!-- NF_V85 site-guard-brand-watch -->
+
+
+<!-- /NF_V85 -->
+
+
+<!-- NF_CINE85 bangla-hindi-cinema-channels -->
+
+
+
+
+<!-- NF_DUAL88 dual-voice rows + language selector in all players -->
+
+
+<!-- /NF_DUAL88 -->
+
+
+<!-- NF_V87 cinema-regional-dual -->
+
+<!-- /NF_V87 -->
+
+
+
+
+<!-- NF_AKASH_POPULAR akash-serial -->
+
+<!-- /NF_AKASH_POPULAR -->
+
+
+<!-- NF_V90 watermark-lower-brighter -->
+
+
+<!-- /NF_V90 -->
+
+
+<!-- NF_GAMESFIX ludo-scroll-fullscreen -->
+
+
+<!-- /NF_GAMESFIX -->
+
+
+<!-- NF_SUPERHERO marvel-dc-by-language -->
+
+<!-- /NF_SUPERHERO -->
+
+
+<!-- NF_POPULAR_SHOWS kapil-bigg-boss -->
+
+<!-- /NF_POPULAR_SHOWS -->
+
+
+<!-- NF_LIVEDESIGN live-tv-premium-compact -->
+
+<!-- /NF_LIVEDESIGN -->
+
+
+<!-- NF_SATELLITE satellite-pass-notification -->
+
+
+<!-- /NF_SATELLITE -->
+
+
+
+
+<!-- NF_CINEMA_EXPAND free-cinema-collection -->
+
+<!-- /NF_CINEMA_EXPAND -->
+
+
+<!-- NF_HERO_CINEMA shakib-manna-heroes -->
+
+<!-- /NF_HERO_CINEMA -->
+
+
+<!-- NF_STAR_WORLD star-turkish-world-dub -->
+
+<!-- /NF_STAR_WORLD -->
+
+
+<!-- NF_MEGA_COLLECTION legal-large-catalog-hourly -->
+
+
+<!-- /NF_MEGA_COLLECTION -->
+
+
+
+
+<!-- NF_TV_THUMBS tv-poster-thumbnails-filled-rows -->
+
+
+<!-- /NF_TV_THUMBS -->
+
+
+<!-- NF_TV122 -->
+
+
+<!-- /NF_TV122 -->
+
+
+<!-- NF_SPORTS129 sports-collection-mapping-compact -->
+
+
+<!-- /NF_SPORTS129 -->
+
+<!-- NF_AW_TURKISH avengers-war-turkish-upload -->
+
+<!-- /NF_AW_TURKISH -->
+
+<!-- NF_V133 -->
+
+
+<!-- /NF_V133 -->
+
+<!-- NF_TAPONLY134 strict-tap-only -->
+
+<!-- /NF_TAPONLY134 -->
+
+
+<!-- NF_V135 direct-home/tv/stable-counts/no-israel/ai-keys -->
+
+
+<!-- /NF_V135 -->
+
+
+<!-- NF_V136 ai-key-validation -->
+
+<!-- /NF_V136 -->
+
+
+<!-- NF_V137 server-auth -->
+
+<!-- /NF_V137 -->
+
+
+<!-- NF_V146_AUDIT_ADS -->
+
+
+
+<!-- NF_V147_ADSLOT -->
+
+
+<!-- NF_V165 servers/failover/contact/perf -->
+
+
+<!-- /NF_V165 -->
+<!-- NF_V166 audit + AI-run fix -->
+
+<!-- /NF_V166 -->
+<!-- NF_V167 lawful M3U + TVGarden/iptv-org arranged, guide/finder, AI auto, weekly audit -->
+
+
+<!-- /NF_V167 -->
+<!-- NF_V168 TV Garden separate file, Server2 backups, BDIX option -->
+
+
+<!-- /NF_V168 -->
+
+
+
+<div id="nf174sheet" role="dialog" aria-modal="true" aria-labelledby="nf174st">
+<div class="nf174card">
+<h2 id="nf174st">⬇️ অ্যাপ নামছে…</h2>
+<p class="sub" id="nf174ssub">শেষ হলে শুধু এই ৪টা চাপ — ব্যাস, ইনস্টল হয়ে যাবে।</p>
+<div class="nf174step"><b class="n">১</b><span id="nf174s1">ডাউনলোড শেষ হলে উপরের <b>ফাইলে চাপ</b> দিন</span></div>
+<div class="nf174step"><b class="n">২</b><span id="nf174s2"><b>Personal</b> চাপুন (Work নয়)</span></div>
+<div class="nf174step"><b class="n">৩</b><span id="nf174s3"><b>Package installer</b> চাপুন → <b>Just once</b></span></div>
+<div class="nf174step"><b class="n">৪</b><span id="nf174s4"><b>Install</b> চাপুন — শেষ! 🎉</span></div>
+<p class="nf174safe" id="nf174safe">🔒 নিরাপদ: এটা আমাদের নিজের সাইটের অ্যাপ, শুধু ইন্টারনেট অনুমতি নেয় — ক্যামেরা/মাইক নয়। Personal / Package installer পর্দাগুলো Android ফোনের নিজের নিয়ম, কোনো ওয়েবসাইটই ওগুলো বাদ দিতে পারে না। “অজানা অ্যাপ” অনুমতি চাইলে Allow দিন।</p>
+<button type="button" id="nf174ok">ঠিক আছে 👍</button>
+</div>
+</div>
+
+<!-- NF_V188 admin held report -->
+
+
+<!-- NF_V189 channel visibility: first-screen BD channels, grid above
+     guide/TV Garden, TV Garden merged into main catalog/search -->
+
+
+<!-- /NF_V189 -->
+
+<!-- NF_V191 exact-tap identity: tapped card always wins -->
+
+<!-- /NF_V191 -->
+<!-- noakhaliflix v29 draggable-single-player --><!-- noakhaliflix v16 -->
+<!-- noakhaliflix v4 -->
+
+<!-- noakhaliflix v5 -->
+
+<!-- noakhaliflix v7 auth-admin -->
+<!-- noakhaliflix v10 bangla-english-only -->
+<!-- noakhaliflix v12 logo splash watermark -->
+
+<!-- NF_POSTERFIX poster-tap-play-fix -->
+
+
+<!-- /NF_POSTERFIX -->
+
+<!-- NF_LIVEFIX live-card-tap-play-fix -->
+
+
+<!-- /NF_LIVEFIX -->
+
+<!-- NF_BANGLA_KIDS bangla-cartoon-kids-top -->
+
+
+<!-- /NF_BANGLA_KIDS -->
+
+<!-- NF_VISIBLE_PLAYER audio-no-screen-fix + bangla-hindi-cinema-top -->
+
+
+<!-- /NF_VISIBLE_PLAYER -->
+
+<!-- NF_YTFIX youtube-playback-deep-fix -->
+
+
+<!-- /NF_YTFIX -->
+
+
+<!-- /NF_BD_SPORTS -->
+
+<!-- NF_SPORTS102 sports-categories-mini-player -->
+
+
+
+<!-- NF_WM_SMALL watermark-smaller-lower-fainter -->
+
+
+<!-- /NF_WM_SMALL -->
+
+<!-- NF_BUFFER_FUN delightful-buffering -->
+
+
+<!-- /NF_BUFFER_FUN -->
+
+<!-- NF_SEARCH_ALIAS bangla-english-transliteration-search -->
+
+
+<!-- /NF_SEARCH_ALIAS -->
+
+<!-- NF_HOURLY_AI hourly-ai-workers -->
+
+
+<!-- /NF_HOURLY_AI -->
+
+<!-- NF_NATOK_SERIAL bangla-natok-series-serial-popular-front -->
+
+
+<!-- /NF_NATOK_SERIAL -->
+
+<!-- NF_NOTICE_FIX one-notice-verified-fallback -->
+
+
+<!-- /NF_NOTICE_FIX -->
+
+<!-- NF_BG_PLAYBACK screen-off-background-playback -->
+
+
+<!-- /NF_BG_PLAYBACK -->
+
+<!-- NF_THUMB_FIX real-thumbnails-compact-cards -->
+
+
+<!-- /NF_THUMB_FIX -->
+
+<!-- NF_EXACT_TAP exact-video-cancels-channel-fallback -->
+
+
+<!-- /NF_EXACT_TAP -->
+
+<!-- NF_PERF performance + update-accept -->
+
+
+<!-- /NF_PERF -->
+
+<!-- NF_INSTALL_BUFFER_MAINT install-buffering-maintenance -->
+
+
+<!-- /NF_INSTALL_BUFFER_MAINT -->
+
+<!-- NF_MASTER_AI master-coordinator-single-scheduler -->
+
+
+<!-- /NF_MASTER_AI -->
+
+<!-- NF_TV119 tv detect/remote/native-hls/friendly-error/header/install -->
+
+
+<!-- /NF_TV119 -->
+
+<!-- NF_TVCARDS123 tv-live-cards + install -->
+
+
+<!-- /NF_TVCARDS123 -->
+
+<!-- NF_HERO124 hero-sync + bright-wordmark -->
+
+
+<!-- /NF_HERO124 -->
+
+<!-- NF_CONTRAST_V126 strong colours: rail/category labels clear on TV+phone, hero mismatch guard -->
+
+
+<!-- /NF_CONTRAST_V126 -->
+
+<!-- NF_TVHOME_V127 TV home cinema/natok rows prominent, thumbs eager, install strip -->
+
+
+<!-- /NF_TVHOME_V127 -->
+
+<!-- NF_MOBILE128 mobile header/install overlap, true channel count, hero spacing -->
+
+
+<!-- /NF_MOBILE128 -->
+
+<!-- NF_NO_AUTOPLAY130 tap-only-playback -->
+
+<!-- /NF_NO_AUTOPLAY130 -->
+
+<!-- NF_V139 player-sync-abort-toast-counters -->
+
+
+<!-- /NF_V139 -->
+
+<!-- NF_V140 multi-server-sources-failover -->
+
+
+<!-- /NF_V140 -->
+
+<!-- NF_V141 one-player-only -->
+
+
+<!-- /NF_V141 -->
+
+<!-- NF_V142 admin-lock -->
+
+
+<!-- /NF_V142 -->
+
+<!-- NF_V143 ai-key-unify -->
+
+<!-- /NF_V143 -->
+
+<!-- NF_V144 channel-lock + ai-status -->
+
+<!-- /NF_V144 -->
+
+<!-- NF_V145 youtube rotate/fullscreen -->
+
+
+<!-- /NF_V145 -->
+
+<!-- NF_V150 admin-unlock-sync -->
+
+<!-- /NF_V150 -->
+
+<!-- NF_V151 iptv-org-6country-verified + tv-fullscreen-remote -->
+
+
+<!-- /NF_V151 -->
+
+<!-- NF_V152 ai-provider-sync -->
+
+<!-- /NF_V152 -->
+
+<!-- NF_V153 best-ai-coordinator-workers-servers -->
+
+<!-- /NF_V153 -->
+<!-- NF_V154 spec-audit: server-auth-authoritative + adslot-no-forced-dismiss -->
+
+
+<!-- /NF_V154 -->
+<!-- NF_V155 version-numbers-admin-only -->
+
+<!-- /NF_V155 -->
+<!-- NF_V156 admin-ai-stable-no-flicker -->
+
+
+<!-- /NF_V156 -->
+<!-- NF_V157 best-ai-sequential-find-fix-backup + one-qa -->
+
+<!-- /NF_V157 -->
+<!-- NF_V158 one-job-per-ai + slow-audit + dubbing-worker -->
+
+<!-- /NF_V158 -->
+<!-- NF_V159 supplied-m3u screening report (Admin only) -->
+
+<!-- /NF_V159 -->
+<!-- NF_V160 supplied-batch screening -->
+
+<!-- /NF_V160 -->
+<!-- NF_V161 admin any-m3u import: publish only lawful+working -->
+
+<!-- /NF_V161 -->
+<!-- NF_V162 gemini-chief 5min workers: lawful add, count never drops -->
+
+<!-- /NF_V162 -->
+<!-- NF_V163 one playback engine: exact tap, same-channel failover -->
+
+
+<!-- /NF_V163 -->
+<!-- NF_V164 our channels & pages: in-app video cards -->
+
+
+<!-- /NF_V164 -->
+
+<!-- NF_V169 seo-404-dmca-tapstart-currency-perf-help -->
+
+
+<!-- /NF_V169 -->
+
+<!-- NF_V170 lawful sources, daily check, geo msg, dubbing audio, VIP, go-links, lite -->
+
+
+<!-- /NF_V170 -->
+
+<!-- NF_V172 direct app download top, other download options removed -->
+
+<!-- /NF_V172 -->
+
+<!-- NF_V173 download section info + floating top banner -->
+
+<!-- /NF_V173 -->
+
+<!-- NF_V174 simple install + developer profile -->
+
+<!-- /NF_V174 -->
+
+<!-- NF_V176 app-hang: app-lite paint + bounded lazy images -->
+
+
+<!-- /NF_V176 -->
+
+<!-- NF_V177 Noakhaliflix Tottho Bhandar card -->
+
+
+<!-- /NF_V177 -->
+
+
+
+
+
+
+
+<!-- NF_V219_BG background playback + ID card + share -->
+
+
+<!-- NF_V220 PiP + share publicity + sub-admin toggle -->
+
+
+<!-- NF_V221 floating-hide + app-update prompt -->
+
+
+<!-- NF_V221 google sign-in + forgot-password honest flow -->
+
+
+<!-- NF_V222 admin body class for robot hide -->
+
+
+<!-- NF_V223 ai-key migration: merge all stores, never clear -->
+
+<!-- NF_V224 server-ai chief + specialist team -->
+
+
+<!-- NF_V225 code+design+security AI -->
+
+
+<!-- NF_V226 audit fix: exact-tap/sound/header/counts/logs -->
+
+
+<!-- NF_V227 counts/comment/header/floating fix -->
+
+
+<script defer src="/app-v239.js"></script></body></html>

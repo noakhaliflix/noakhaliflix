@@ -1,0 +1,134 @@
+/
+  Content-Type: text/html; charset=utf-8
+  Cache-Control: no-cache
+/index.html
+  Content-Type: text/html; charset=utf-8
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Content-Type: application/manifest+json; charset=utf-8
+  Cache-Control: no-cache
+/sw.js
+  Content-Type: text/javascript; charset=utf-8
+  Cache-Control: no-cache
+/version.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: no-store
+/*
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# nf169
+/tvgarden.json
+  X-Robots-Tag: noindex
+/tvgarden.m3u
+  X-Robots-Tag: noindex
+/version.json
+  X-Robots-Tag: noindex
+/logo.webp
+  Cache-Control: public, max-age=604800
+/developer.webp
+  Cache-Control: public, max-age=604800
+/*
+  X-Content-Type-Options: nosniff
+
+# nf171 app downloads
+/noakhaliflix-phone.apk
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: no-cache
+/noakhaliflix-tv.apk
+  Content-Type: application/vnd.android.package-archive
+  Cache-Control: no-cache
+
+# nf187 Tottho Bhandar freshness
+/noakhali
+  Content-Type: text/html; charset=utf-8
+  Cache-Control: no-cache
+/noakhali.html
+  Content-Type: text/html; charset=utf-8
+  Cache-Control: no-cache
+/noakhali-data.json
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+# nf189 channel data freshness
+/tvgarden.json
+  Cache-Control: no-cache
+
+# nf199 extra47 freshness
+/extra47.json
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+# nf200 add77 freshness
+/add77.json
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+# nf201 extra43 freshness
+/extra43.json
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+# nf202 data28 freshness
+/data28.json
+  Cache-Control: no-cache
+  X-Robots-Tag: noindex
+
+/app-v228.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v228.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v229.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v229.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v230.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v230.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v231.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v231.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v232.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v232.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v233.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v233.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v234.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v234.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v235.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v235.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v236.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v236.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v237.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v237.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v238.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v238.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/app-v239.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v239.css
+  Cache-Control: public, max-age=31536000, immutable

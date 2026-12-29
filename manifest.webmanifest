@@ -1,0 +1,71 @@
+{
+ "name": "Noakhaliflix — ফ্রি লাইভ টিভি, সিনেমা আর খেলা",
+ "short_name": "Noakhaliflix",
+ "description": "ফ্রি লাইভ টিভি, সিনেমা, খেলা, কিডস, গান, রেডিও আর প্রবাসী সেবা — সব এক জায়গায়।",
+ "id": "/",
+ "start_url": "/?source=pwa",
+ "scope": "/",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#071512",
+ "theme_color": "#071512",
+ "lang": "bn",
+ "dir": "ltr",
+ "categories": [
+  "entertainment",
+  "music",
+  "news"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "লাইভ টিভি",
+   "url": "/?go=live",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "সিনেমা",
+   "url": "/?go=cinema",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  },
+  {
+   "name": "রেডিও",
+   "url": "/?go=radio",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ]
+}

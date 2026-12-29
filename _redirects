@@ -1,0 +1,11 @@
+# Noakhaliflix path redirects. www->apex 301 must be a zone
+# Redirect Rule in the Cloudflare dashboard (domain-level rules
+# are not supported in this file). See GSC-SETUP.md.
+/home / 301
+/live /live-tv 301
+/tv /live-tv 301
+/movie /cinema 301
+/movies /cinema 301
+/cartoon /kids 301
+/sport /sports 301
+/admin /?view=admin 302
