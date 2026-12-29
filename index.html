@@ -8,7 +8,7 @@
 <!-- NF_MASTER_LITE_EARLY 1gb-ram-lite-guard -->
 
 <!-- /NF_MASTER_LITE_EARLY -->
-<script>/*NF239 early TV guard*/(function(){var tv=/TV|Android TV|SmartTV|Tizen|webOS|BRAVIA|AFT/i.test(navigator.userAgent)||(screen.width>=1280&&!('ontouchstart' in window));window.__NF_TV=tv;if(tv){document.documentElement.className+=' nf-tv-lite';var si=window.setInterval;window.setInterval=function(f,d){return si(f,Math.max(d||0,4000))};}})();</script><meta name="referrer" content="strict-origin-when-cross-origin">
+<script>/*NF240 early TV guard*/(function(){var tv=/TV|Android TV|SmartTV|Tizen|webOS|BRAVIA|AFT|NoakhaliflixTV/i.test(navigator.userAgent)||/[?&]source=android-tv/.test(location.search)||(screen.width>=1280&&!('ontouchstart' in window))||(screen.width>=1024&&window.matchMedia&&matchMedia('(hover:none)').matches&&matchMedia('(pointer:none)').matches);window.__NF_TV=tv;if(tv){document.documentElement.className+=' nf-tv-lite';var si=window.setInterval;window.setInterval=function(f,d){return si(f,Math.max(d||0,5000))};}setTimeout(function(){var e=document.getElementById('nfSplash');if(e){e.classList.add('done');e.style.display='none';setTimeout(function(){if(e.parentNode)e.remove()},600)}},tv?1400:2600);})();</script><meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Noakhaliflix — ফ্রি লাইভ টিভি, সিনেমা আর খেলা</title>
 <meta name="description" content="Noakhaliflix: ফ্রি লাইভ টিভি, সিনেমা, খেলা, কিডস, গান আর প্রবাসী সেবা — সব এক জায়গায়। Developer: Nazrul Islam Shanto">
 <link rel="canonical" href="https://noakhaliflix.com/">
@@ -31,7 +31,7 @@
 <!-- /NF_V174CSS -->
 
 
-<link rel="stylesheet" href="/app-v239.css"><link rel="preload" href="/app-v239.js" as="script"><link rel="preconnect" href="https://noakhaliflix-hourly.info-ni-shanto.workers.dev"><link rel="dns-prefetch" href="https://i.imgur.com"><link rel="dns-prefetch" href="https://www.youtube.com"><style>body{background:#000;color:#f5f1e6}#nfSplash{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:linear-gradient(180deg,#0077c8,#000);text-align:center}</style></head><body>
+<link rel="stylesheet" href="/app-v240.css"><link rel="preload" href="/app-v240.js" as="script"><link rel="preconnect" href="https://noakhaliflix-hourly.info-ni-shanto.workers.dev"><link rel="dns-prefetch" href="https://i.imgur.com"><link rel="dns-prefetch" href="https://www.youtube.com"><style>body{background:#000;color:#f5f1e6}#nfSplash{position:fixed;inset:0;z-index:500;display:grid;place-items:center;background:linear-gradient(180deg,#0077c8,#000);text-align:center}</style></head><body>
 <!-- NF_BOOT135 tv-boot-guard -->
 
 <!-- /NF_BOOT135 -->
@@ -135,7 +135,7 @@
 <section class="view" id="view-cinema"><div class="toolbar"><h1 data-i="cinema">সিনেমা হাউজ</h1></div><div id="cinemaRows"></div><div id="v5cinema"></div></section>
 <section class="view" id="view-kids">
  <div class="kidsHero"><h1>🧒 <span data-i="kids">কিডস</span></h1><p data-i="kidsDesc">বাংলা কার্টুন সবার আগে — ছবি দেখে ট্যাপ করলেই চলবে।</p>
- <button class="play" onclick="exitKids()">🔒 <span data-i="exitKids">কিডস থেকে বের হন (PIN)</span></button></div>
+ <button class="play" onclick="exitKids()">🏠 <span data-i="exitKids">হোমে যান</span></button></div>
  <div id="kidsRows"></div><div id="v5kids"></div></section>
 <section class="view" id="view-music"><div class="toolbar"><h1 data-i="music">গান</h1></div><div id="musicRows"></div><div id="v5music"></div></section>
 <section class="view" id="view-games"><div class="toolbar"><h1 data-i="games">গেমস</h1></div>
@@ -254,8 +254,6 @@
    <textarea id="m3uText" rows="5" data-ph="m3uPh" placeholder="M3U পেস্ট করুন"></textarea>
    <button class="act" onclick="addM3U()" data-i="import">ইমপোর্ট করুন</button><p id="m3uMsg"></p>
    <small style="color:#b3b3b3" data-i="m3uNote">শুধু নিজের/অনুমতিপ্রাপ্ত/ফ্রি-টু-এয়ার প্লেলিস্ট।</small></div>
-  <div class="panel"><h2>🧒 কিডস PIN</h2><input id="kidsPinNew" type="password" inputmode="numeric" placeholder="নতুন কিডস PIN">
-   <button class="act alt" onclick="setKidsPin()" data-i="save">সেভ করুন</button></div>
   <div class="adminGrid">
   <div class="panel"><h2>🎨 সাইট সেটিংস</h2>
    <label>সাইটের নাম</label><input id="setName" placeholder="Noakhaliflix">
@@ -1050,4 +1048,4 @@
 <!-- NF_V227 counts/comment/header/floating fix -->
 
 
-<script defer src="/app-v239.js"></script></body></html>
+<script defer src="/app-v240.js"></script></body></html>
