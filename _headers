@@ -162,3 +162,8 @@
   Cache-Control: public, max-age=31536000, immutable
 /app-v245.css
   Cache-Control: public, max-age=31536000, immutable
+
+/app-v246.js
+  Cache-Control: public, max-age=31536000, immutable
+/app-v246.css
+  Cache-Control: public, max-age=31536000, immutable
