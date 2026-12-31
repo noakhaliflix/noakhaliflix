@@ -1,10 +1,10 @@
-/* Noakhaliflix service worker v243 — silent auto-update, app shell only.
+/* Noakhaliflix service worker v244 — silent auto-update, app shell only.
    Streams, YouTube, radio and APIs are never cached. */
-var VERSION = 243;
-var CACHE = 'noakhaliflix-v243';
+var VERSION = 244;
+var CACHE = 'noakhaliflix-v244';
 var SHELL = ['/index.html', '/manifest.webmanifest', '/logo.png',
              '/icon-192.png', '/icon-512.png', '/icon-maskable-512.png',
-             '/developer.webp', '/app-v243.js', '/app-v243.css'];
+             '/developer.webp', '/app-v244.js', '/app-v244.css'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
     return Promise.all(SHELL.map(function (u) {
