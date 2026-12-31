@@ -1,7 +1,7 @@
 {
  "app": "Noakhaliflix",
- "version": 246,
- "versionLabel": "v246",
+ "version": 247,
+ "versionLabel": "v247",
  "updated": "2026-12-31",
  "autoUpdate": true,
  "_v89": true,
@@ -162,5 +162,6 @@
  "_v243": true,
  "_v244": true,
  "_v245": true,
- "_v246": true
+ "_v246": true,
+ "_v247": true
 }
