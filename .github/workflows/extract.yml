@@ -11,7 +11,7 @@ jobs:
       - name: Extract zip contents to repository root
         run: |
           rm -rf _extracted && mkdir _extracted
-          unzip -o noakhaliflix-backup-lite-v243.zip -d _extracted
+          unzip -o noakhaliflix-backup-lite-v244.zip -d _extracted
           rm -rf _extracted/__MACOSX
           if [ ! -f _extracted/index.html ]; then
             count=$(find _extracted -mindepth 1 -maxdepth 1 -type d | wc -l)
